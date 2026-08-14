@@ -1,0 +1,11 @@
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\bin\Debug\net10.0\CodigoProducto.Datos.deps.json
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\bin\Debug\net10.0\CodigoProducto.Datos.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\bin\Debug\net10.0\CodigoProducto.Datos.pdb
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\CodigoProducto.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\CodigoProducto.Datos.AssemblyInfoInputs.cache
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\CodigoProducto.Datos.AssemblyInfo.cs
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\CodigoProducto.Datos.csproj.CoreCompileInputs.cache
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\CodigoProducto.Datos.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\refint\CodigoProducto.Datos.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\CodigoProducto.Datos.pdb
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Datos\obj\Debug\net10.0\ref\CodigoProducto.Datos.dll

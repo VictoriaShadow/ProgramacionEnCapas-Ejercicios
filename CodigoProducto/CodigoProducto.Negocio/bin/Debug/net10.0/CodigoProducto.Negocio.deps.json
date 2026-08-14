@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CodigoProducto.Negocio/1.0.0": {
+        "dependencies": {
+          "CodigoProducto.Datos": "1.0.0"
+        },
+        "runtime": {
+          "CodigoProducto.Negocio.dll": {}
+        }
+      },
+      "CodigoProducto.Datos/1.0.0": {
+        "runtime": {
+          "CodigoProducto.Datos.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CodigoProducto.Negocio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CodigoProducto.Datos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

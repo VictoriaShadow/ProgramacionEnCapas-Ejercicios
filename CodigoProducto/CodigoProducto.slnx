@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CodigoProducto.Datos/CodigoProducto.Datos.csproj" />
+  <Project Path="CodigoProducto.Negocio/CodigoProducto.Negocio.csproj" />
+  <Project Path="CodigoProducto.Presentacion/CodigoProducto.Presentacion.csproj" />
+</Solution>

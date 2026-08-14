@@ -1,0 +1,15 @@
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\bin\Debug\net10.0\CodigoProducto.Negocio.deps.json
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\bin\Debug\net10.0\CodigoProducto.Negocio.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\bin\Debug\net10.0\CodigoProducto.Negocio.pdb
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\bin\Debug\net10.0\CodigoProducto.Datos.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\bin\Debug\net10.0\CodigoProducto.Datos.pdb
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.csproj.AssemblyReference.cache
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.AssemblyInfoInputs.cache
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.AssemblyInfo.cs
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.csproj.CoreCompileInputs.cache
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoPr.4A51B0D2.Up2Date
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\refint\CodigoProducto.Negocio.dll
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\CodigoProducto.Negocio.pdb
+C:\Users\valen\source\repos\CodigoProducto\CodigoProducto.Negocio\obj\Debug\net10.0\ref\CodigoProducto.Negocio.dll

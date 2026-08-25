@@ -1,0 +1,15 @@
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\bin\Debug\net10.0\Legajo.Negocio.deps.json
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\bin\Debug\net10.0\Legajo.Negocio.dll
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\bin\Debug\net10.0\Legajo.Negocio.pdb
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\bin\Debug\net10.0\Legajo.Datos.dll
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\bin\Debug\net10.0\Legajo.Datos.pdb
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.csproj.AssemblyReference.cache
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.AssemblyInfoInputs.cache
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.AssemblyInfo.cs
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.csproj.CoreCompileInputs.cache
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.N.8222FE2C.Up2Date
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.dll
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\refint\Legajo.Negocio.dll
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\Legajo.Negocio.pdb
+C:\Users\valen\source\repos\Legajo\Legajo.Negocio\obj\Debug\net10.0\ref\Legajo.Negocio.dll

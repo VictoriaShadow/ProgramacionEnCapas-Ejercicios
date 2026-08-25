@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Legajo.Datos/Legajo.Datos.csproj" />
+  <Project Path="Legajo.Negocio/Legajo.Negocio.csproj" />
+  <Project Path="Legajo.Presentacion/Legajo.Presentacion.csproj" />
+</Solution>

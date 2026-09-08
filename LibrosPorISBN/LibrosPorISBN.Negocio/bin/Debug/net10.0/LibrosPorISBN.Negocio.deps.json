@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LibrosPorISBN.Negocio/1.0.0": {
+        "dependencies": {
+          "LibrosPorISBN.Datos": "1.0.0"
+        },
+        "runtime": {
+          "LibrosPorISBN.Negocio.dll": {}
+        }
+      },
+      "LibrosPorISBN.Datos/1.0.0": {
+        "runtime": {
+          "LibrosPorISBN.Datos.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LibrosPorISBN.Negocio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LibrosPorISBN.Datos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

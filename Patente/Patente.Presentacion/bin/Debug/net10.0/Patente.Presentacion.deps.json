@@ -1,0 +1,55 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Patente.Presentacion/1.0.0": {
+        "dependencies": {
+          "Patente.Negocio": "1.0.0"
+        },
+        "runtime": {
+          "Patente.Presentacion.dll": {}
+        }
+      },
+      "Patente.Datos/1.0.0": {
+        "runtime": {
+          "Patente.Datos.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Patente.Negocio/1.0.0": {
+        "dependencies": {
+          "Patente.Datos": "1.0.0"
+        },
+        "runtime": {
+          "Patente.Negocio.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Patente.Presentacion/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Patente.Datos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Patente.Negocio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

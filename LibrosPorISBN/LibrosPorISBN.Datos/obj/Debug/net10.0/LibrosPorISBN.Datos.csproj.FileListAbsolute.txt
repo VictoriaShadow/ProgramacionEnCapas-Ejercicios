@@ -1,0 +1,11 @@
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\bin\Debug\net10.0\LibrosPorISBN.Datos.deps.json
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\bin\Debug\net10.0\LibrosPorISBN.Datos.dll
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\bin\Debug\net10.0\LibrosPorISBN.Datos.pdb
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\LibrosPorISBN.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\LibrosPorISBN.Datos.AssemblyInfoInputs.cache
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\LibrosPorISBN.Datos.AssemblyInfo.cs
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\LibrosPorISBN.Datos.csproj.CoreCompileInputs.cache
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\LibrosPorISBN.Datos.dll
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\refint\LibrosPorISBN.Datos.dll
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\LibrosPorISBN.Datos.pdb
+C:\Users\valen\source\repos\LibrosPorISBN\LibrosPorISBN.Datos\obj\Debug\net10.0\ref\LibrosPorISBN.Datos.dll

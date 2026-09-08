@@ -1,0 +1,15 @@
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\bin\Debug\net10.0\IdEmpleado.Negocio.deps.json
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\bin\Debug\net10.0\IdEmpleado.Negocio.dll
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\bin\Debug\net10.0\IdEmpleado.Negocio.pdb
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\bin\Debug\net10.0\IdEmpleado.Datos.dll
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\bin\Debug\net10.0\IdEmpleado.Datos.pdb
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.csproj.AssemblyReference.cache
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.AssemblyInfoInputs.cache
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.AssemblyInfo.cs
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.csproj.CoreCompileInputs.cache
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmplea.9B5F090B.Up2Date
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.dll
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\refint\IdEmpleado.Negocio.dll
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\IdEmpleado.Negocio.pdb
+C:\Users\valen\source\repos\IdEmpleado\IdEmpleado.Negocio\obj\Debug\net10.0\ref\IdEmpleado.Negocio.dll
